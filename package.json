@@ -1,0 +1,1 @@
+{"description":"One broadsheet image summing up Saturday 28 November 2026 world news. Node 22 stdlib only.","engines":{"node":">=22"},"license":"MIT","name":"news-image-20261128","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
